@@ -152,8 +152,13 @@ Exploring intelligent applications, LLM integration, AI agents and automation.
 ---
 
 
+
 ## 📈 Contribution Graph
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=prashantsinghjadaun&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" width="100%" alt="Contribution Graph"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/prashantsinghjadaun/prashantsinghjadaun/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/prashantsinghjadaun/prashantsinghjadaun/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/prashantsinghjadaun/prashantsinghjadaun/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
 </p>
