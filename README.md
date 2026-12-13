@@ -151,8 +151,9 @@ Exploring intelligent applications, LLM integration, AI agents and automation.
 
 ---
 
+
 ## 📈 Contribution Graph
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=prashantsinghjadaun&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph"/>
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=prashantsinghjadaun&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true" width="100%" alt="Contribution Graph"/>
 </p>
